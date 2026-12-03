@@ -18,7 +18,25 @@
 | **Linux (Pardus / Debian / Ubuntu)** | `DM-MTAL-Ders-Dagitim-v2.2.1-Linux-Pardus.tar.gz` | Arşivi açın → `bash KISAYOL_OLUSTUR.sh` veya `bash baslat.sh` çalıştırın |
 | **macOS (Apple Silicon & Intel)** | `DM-MTAL-Ders-Dagitim-v2.2.1-macOS.zip` | Arşivi açın → `KISAYOL_OLUSTUR.command` veya `BASLAT.command` çalıştırın |
 
-> **Kapsamlı Kullanım Kılavuzu:** Her paketin içinde ve bu depoda bulunan **[DM_MTAL_Kullanim_Kilavuzu.pdf](DM_MTAL_Kullanim_Kilavuzu.pdf)** dosyasını inceleyebilirsiniz.
+> **Görselli Kullanım Kılavuzu (PDF):** Her paketin içinde ve bu depoda bulunan **[DM_MTAL_Kullanim_Kilavuzu.pdf](DM_MTAL_Kullanim_Kilavuzu.pdf)** dosyasını inceleyebilirsiniz.
+
+---
+
+## Ekran Görüntüleri
+
+### Kontrol Paneli (Okul Ayarları, 5 Günlük Zil Çizelgesi, Toplu Excel & Yedekleme)
+![Kontrol Paneli](docs/screenshots/02_kontrol_paneli.png)
+
+### Otomatik Ders Dağıtım Motoru (OR-Tools CP-SAT) & İnteraktif Haftalık Program
+![Otomatik Dağıtım ve Haftalık Program](docs/screenshots/04_otomatik_dagitim.png)
+
+| Şube Düzenleme (MEB Grup, BEP & Zaman Tablosu) | Ders Programına Bağlı Nöbet Dağıtımı & Rotasyon |
+| :---: | :---: |
+| ![Şube Düzenleme](docs/screenshots/03_sube_duzenle.png) | ![Nöbet Dağıtımı](docs/screenshots/05_nobet_dagitimi.png) |
+
+| Büyük Özet, Okul Genel Çarşaf & Ek Ders Puantaj | Güvenli Giriş Ekranı |
+| :---: | :---: |
+| ![Büyük Özet](docs/screenshots/06_buyuk_ozet.png) | ![Giriş Ekranı](docs/screenshots/01_giris_ekrani.png) |
 
 ---
 
